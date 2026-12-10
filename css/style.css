@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(255, 109, 107);
+}
+ul {
+   justify-content: space-between
+   list-style: none;
+   margin: 12px;
+   padding: 14px 14px;
+   display: flex;
+   background-color: rgb(99, 122, 114);
+   border-radius: 15px;
+   flex-direction: column;
+
+}
+li {
+    margin: auto;
+    border-radius: 50px;
+    padding: auto;
+}
